@@ -1,0 +1,46 @@
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #f2f2f2, #d9d9d9); /* خلفية رمادية فاتحة */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  padding: 10px;
+}
+
+.calculator {
+  background: #1a1a1a; /* خلفية سوداء للآلة الحاسبة */
+  padding: 20px;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 360px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.display {
+  width: 100%;
+  height: 60px;
+  font-size: 2em;
+  margin-bottom: 15px;
+  text-align: right;
+  padding: 10px;
+  border: none;
+  border-radius: 15px;
+  box-sizing: border-box;
+  background-color: #333333; /* رمادي غامق للشاشة */
+  color: #ffd700; /* أصفر للنص */
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+button {
+  height: 60px;
+  font-size: 1.5em;
+  borde
+}
